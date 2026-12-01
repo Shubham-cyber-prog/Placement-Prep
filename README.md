@@ -1,8 +1,3 @@
-
-<p align="center">
-  <img width="405" height="337" alt="image" src="https://github.com/user-attachments/assets/20f67636-ed78-4969-8e97-77d5efd18777" />
-</p>
-
 ---
 
 <h1 align="center">🚀 Placement Preparation Hub</h1>
@@ -21,14 +16,29 @@
 
 ---
 
+## 👨‍💻 About Me
 
+Hi 👋, I'm **Shubham**, a passionate and disciplined developer preparing for **software engineering placements**.
+
+I focus on building **strong fundamentals** and **problem-solving skills** in:
+
+- 🧠 Data Structures & Algorithms (DSA)
+- 🏗️ System Design (LLD & HLD)
+- 💻 Core Computer Science Subjects
+- 🎯 Interview-oriented preparation
+
+This repository reflects my **consistent practice, learning roadmap, and real interview preparation strategy**.
+
+---
 
 ## 📂 Repository Overview
-### To maintain a **well-organized, revision-friendly, and interview-ready** collection of resources and solved problems for placements.
 
 - 🔗 **GitHub Profile:** [Shubham-cyber-prog](https://github.com/Shubham-cyber-prog)
 - 📁 **Repository Name:** `Placement-Prep`
+- 🎯 **Objective:**  
+  To maintain a **well-organized, revision-friendly, and interview-ready** collection of resources and solved problems for placements.
 
+---
 
 ## 🚀 What This Repository Offers
 
@@ -49,40 +59,86 @@
 ---
 
 ## 📁 Repository Structure
-
-This repository serves as both a web platform for interactive placement preparation and a hub for curated content and resources.
-
 ```
 Placement-Prep/
 │
-├── backend/                    # Backend server and API
-│   ├── config/                 # Database and application configuration
-│   ├── controllers/            # Route handlers for API endpoints
-│   ├── middlewares/            # Authentication, error handling, and other middlewares
-│   ├── models/                 # MongoDB schemas and data models
-│   ├── routes/                 # API route definitions
-│   └── utils/                  # Utility functions and helpers
+├── 01-Data-Structures/
+│   ├── 01-Arrays/
+│   │   ├── Theory.md
+│   │   ├── Easy/
+│   │   ├── Medium/
+│   │   └── Hard/
+│   │
+│   ├── 02-Linked-Lists/
+│   ├── 03-Stacks-Queues/
+│   ├── 04-Trees-BST/
+│   ├── 05-Heaps-Priority-Queues/
+│   ├── 06-Graphs/
+│   └── 07-Hash-Tables/
 │
-├── src/                        # Frontend React application
-│   ├── components/             # Reusable UI components (shadcn/ui based)
-│   ├── hooks/                  # Custom React hooks
-│   ├── layouts/                # Page layout components
-│   ├── lib/                    # Utility libraries and configurations
-│   └── pages/                  # Application pages and views
+├── 02-Algorithms/
+│   ├── 01-Searching-Sorting/
+│   ├── 02-Dynamic-Programming/
+│   ├── 03-Backtracking/
+│   ├── 04-Greedy-Algorithms/
+│   ├── 05-Divide-and-Conquer/
+│   └── 06-Sliding-Window/
 │
-├── public/                     # Static assets (favicon, images, robots.txt)
+├── 03-System-Design/
+│   ├── Low-Level-Design/
+│   │   ├── OOP-Principles.md
+│   │   ├── Design-Patterns/
+│   │   └── Case-Studies/
+│   │
+│   ├── High-Level-Design/
+│   │   ├── Scalability.md
+│   │   ├── Databases/
+│   │   ├── Caching/
+│   │   └── Messaging-Queues/
+│   │
+│   └── Real-World-Systems/
 │
-├── Easy/                       # Placement preparation content
-│   └── Medium/                 # Medium difficulty problems and solutions
+├── 04-Company-Wise/
+│   ├── Google/
+│   ├── Amazon/
+│   ├── Microsoft/
+│   ├── Meta/
+│   ├── Apple/
+│   ├── Netflix/
+│   └── Other-Companies/
 │
-├── package.json                # Frontend dependencies and scripts
-├── vite.config.ts              # Vite build configuration
-├── tailwind.config.ts          # Tailwind CSS configuration
-├── tsconfig.json               # TypeScript configuration
-└── README.md                   # This file
+├── 05-Database/
+│   ├── SQL/
+│   ├── NoSQL/
+│   └── Database-Design/
+│
+├── 06-Operating-System/
+│   ├── Process-Management/
+│   ├── Memory-Management/
+│   ├── File-Systems/
+│   └── Threads-Concurrency/
+│
+├── 07-Computer-Networks/
+│   ├── Networking-Basics/
+│   ├── Protocols/
+│   └── Security/
+│
+├── 08-Behavioral/
+│   ├── Common-Questions.md
+│   ├── STAR-Method.md
+│   └── Resume-Tips.md
+│
+├── 09-Practice/
+│   ├── Mock-Interviews/
+│   ├── Coding-Challenges/
+│   └── Timed-Practice/
+│
+└── 10-Resources/
+    ├── Books/
+    ├── Online-Courses/
+    ├── Cheatsheets/
+    └── Roadmaps/
 ```
-
-**Note:** The repository combines a full-stack web application for interactive learning with traditional content organization. Additional content directories (e.g., for Data Structures, Algorithms) are planned for future expansion.
 ---
 
 ## 📅 Study Plan
@@ -104,6 +160,10 @@ A structured <b>12-week roadmap</b> covering <b>DSA, System Design, and Intervie
 ---
 # 📊 Daily Study Schedule
 
+```
+
+---
+
 ## 🌅 Morning Session (2 Hours)
 
 **Focus:** Strengthening basics & fixing weak areas
@@ -116,6 +176,8 @@ A structured <b>12-week roadmap</b> covering <b>DSA, System Design, and Intervie
 
 * 🔁 **30 mins — Previous Mistakes Review**
   Analyze wrong solutions, optimize approaches, and note learnings.
+
+---
 
 ## ☀️ Afternoon Session (2 Hours)
 
@@ -130,12 +192,17 @@ A structured <b>12-week roadmap</b> covering <b>DSA, System Design, and Intervie
 * 📊 **30 mins — Time & Space Complexity Analysis**
   Analyze performance, optimize code, and compare multiple approaches.
 
+---
+
 ## 🌙 Evening Session (1 Hour)
 
 **Focus:** Interview preparation
 
 * 🎯 **60 mins — Mock Interview / Company‑Specific Questions**
   Practice behavioral + technical questions from product‑based companies.
+
+---
+```
 
 📌 *Consistency beats intensity. Follow this schedule daily and iterate weekly for maximum growth.*
 
@@ -184,237 +251,6 @@ A structured <b>12-week roadmap</b> covering <b>DSA, System Design, and Intervie
 * 📄 Keep it **1 page**, clean and ATS-friendly
 
 ---
-
-## 🛠️ Tech Stack
-
-### Frontend
-- **React** - UI library for building the user interface
-- **TypeScript** - Type-safe JavaScript for better development experience
-- **Vite** - Fast build tool and development server
-- **Tailwind CSS** - Utility-first CSS framework for styling
-- **shadcn/ui** - Modern UI components built on Radix UI
-- **React Router** - Declarative routing for React applications
-- **React Query** - Powerful data synchronization for React
-- **Socket.io** - Real-time bidirectional communication
-
-### Backend
-- **Node.js** - JavaScript runtime for server-side development
-- **Express** - Minimal and flexible Node.js web application framework
-- **MongoDB** - NoSQL database for flexible data storage
-- **Mongoose** - Elegant MongoDB object modeling for Node.js
-- **JWT** - JSON Web Tokens for secure authentication
-- **Socket.io** - Real-time, bidirectional and event-based communication
-
-### Other Tools
-- **Git** - Distributed version control system
-- **ESLint** - Tool for identifying and reporting patterns in JavaScript/TypeScript
-- **Prettier** - Code formatter for consistent code style
-
-
-# 🚀 Full Project Setup Guide (For New Contributors)
-
-Welcome 👋
-Follow these steps carefully to set up the project locally.
-
----
-
-# 🖥️ System Requirements
-
-Make sure you have installed:
-
-* Node.js (v18 or higher recommended)
-* npm (comes with Node)
-* Git
-* MongoDB Atlas account
-* VS Code (recommended)
-
-Check versions:
-
-```
-node -v
-npm -v
-git --version
-```
-
----
-
-# 📦 Project Structure
-
-```
-Placement-Prep/
-   ├── frontend  (Vite + React + Firebase)
-   └── backend   (Express + MongoDB + JWT)
-```
-
----
-
-# 🔹 Step 1: Clone Repository
-
-```
-git clone https://github.com/your-username/placement-prep.git
-cd placement-prep
-```
-
----
-
-# 🔹 Step 2: Frontend Setup
-
-```
-cd frontend
-npm install
-```
-
-### Required Frontend Packages (Auto installed via npm install)
-
-* react
-* vite
-* firebase
-* react-router-dom
-* socket.io-client
-* tailwindcss
-* framer-motion
-* react-hook-form
-* zod
-* recharts
-* etc.
-
-### Create `.env` file in frontend folder:
-
-```
-VITE_FIREBASE_API_KEY=your_api_key
-VITE_FIREBASE_AUTH_DOMAIN=your_auth_domain
-VITE_FIREBASE_PROJECT_ID=your_project_id
-VITE_FIREBASE_STORAGE_BUCKET=your_storage_bucket
-VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-VITE_FIREBASE_APP_ID=your_app_id
-```
-
-⚠️ All frontend env variables must start with `VITE_`
-
-### Run frontend:
-
-```
-npm run dev
-```
-
-Frontend runs on:
-
-```
-http://localhost:5173
-```
-
----
-
-# 🔹 Step 3: Backend Setup
-
-Open new terminal:
-
-```
-cd backend
-npm install
-```
-
-### Required Backend Packages (Auto installed)
-
-* express
-* mongoose
-* dotenv
-* cors
-* bcryptjs
-* jsonwebtoken
-* helmet
-* morgan
-* socket.io
-* express-validator
-* compression
-
----
-
-### Create `.env` file in backend folder:
-
-```
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/placementprep
-PORT=5000
-JWT_SECRET=your_secret_key
-```
-
-⚠️ Replace username and password with your MongoDB Atlas credentials.
-
----
-
-# 🔹 Step 4: Run Backend
-
-```
-npm start
-```
-
-Backend runs on:
-
-```
-http://localhost:5000
-```
-
----
-
-# 🔹 Step 5: MongoDB Setup
-
-1. Go to MongoDB Atlas
-2. Create cluster
-3. Create database user
-4. Whitelist your IP (0.0.0.0/0 for development)
-5. Copy connection string
-
----
-
-# 🔹 Step 6: Important Rules
-
-* Never push `.env` file
-* Never commit API keys
-* Always create a new branch before contributing
-* Follow project folder structure
-
----
-
-# 🔹 Common Errors & Fix
-
-### ❌ MONGODB_URI undefined
-
-Check backend `.env` variable name
-
-### ❌ Firebase not working
-
-Check frontend `.env` and restart server
-
-### ❌ Port already in use
-
-Kill process:
-
-```
-sudo kill -9 $(lsof -t -i:5000)
-```
-
----
-
-# 🎯 Final Run (Both Servers)
-
-Terminal 1:
-
-```
-cd frontend
-npm run dev
-```
-
-Terminal 2:
-
-```
-cd backend
-npm start
-```
-
----
-
-# 🚀 You're Ready to Contribute!
-
 
 ## 🤝 Contribution Guide
 
@@ -469,19 +305,6 @@ git push origin feature/your-feature
 </div>
 
 ---
-## 🏆 Hall of Fame
-
-Big thanks to all the awesome contributors who helped make this project better! 🙌  
-Your efforts help students prepare for placements with quality resources 🚀
-
-<p align="center">
-  <a href="https://github.com/Shubham-cyber-prog/Placement-Prep/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=Shubham-cyber-prog/Placement-Prep" />
-  </a>
-</p>
-
-> _Thank you to everyone who has contributed!_
-
 
 ## ⭐ Support
 
@@ -492,8 +315,10 @@ If this repository helped you:
 * 🐛 Report issues
 * 💡 Suggest improvements
 
-🚀 **Happy Coding & Best Wishes for Your Interviews!** 🎯  
+<div ali![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support-yellow?style=for-the-badge\&logo=buymeacoffee)gn="center">
+🚀 **Happy Coding & Best Wishes for Your Interviews!** 🎯
 *"The only way to learn coding is to write a lot of code and solve a lot of problems."*
+</div>
 
 ---
 
@@ -505,8 +330,9 @@ This project is licensed under the **MIT License** — see the `LICENSE` file fo
 
 Made with ❤️ by **Shubham**
 
-![Profile Views](https://img.shields.io/badge/Profile%20Views-—-blue)
-
+![Profile Views](https://profile-counter.glitch.me/Shubham-cyber-prog/count.svg)
 
 </div>
+---
+
 

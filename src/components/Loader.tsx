@@ -1,50 +1,48 @@
-import { motion } from "framer-motion";
-
-interface LoaderProps {
-  size?: "sm" | "md" | "lg";
-  text?: string;
-}
-
-const Loader = ({ size = "md", text }: LoaderProps) => {
-  const sizeClasses = {
-    sm: "w-8 h-8",
-    md: "w-12 h-12",
-    lg: "w-16 h-16",
-  };
-
-  return (
-    <div className="flex flex-col items-center justify-center gap-4">
-      <div className="relative">
-        {/* Outer spinning ring */}
-        <motion.div
-          className={`${sizeClasses[size]} rounded-full border-2 border-primary/20`}
-          animate={{ rotate: 360 }}
-          transition={{ duration: 2, repeat: Infinity, ease: "linear" }}
-        >
-          <div className="absolute top-0 left-1/2 w-2 h-2 -translate-x-1/2 -translate-y-1/2 bg-primary rounded-full glow" />
-        </motion.div>
-        
-        {/* Inner pulsing dot */}
-        <motion.div
-          className="absolute inset-0 flex items-center justify-center"
-          animate={{ scale: [1, 1.2, 1] }}
-          transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <div className="w-3 h-3 bg-primary rounded-full glow" />
-        </motion.div>
-      </div>
-      
-      {text && (
-        <motion.p
-          className="text-sm text-muted-foreground"
-          animate={{ opacity: [0.5, 1, 0.5] }}
-          transition={{ duration: 1.5, repeat: Infinity }}
-        >
-          {text}
-        </motion.p>
-      )}
-    </div>
-  );
+type LoaderProps = {
+  message?: string;
+  size?: 'sm' | 'md' | 'lg';
 };
 
-export default Loader;
+const sizes = {
+  sm: { ring: 'h-8 w-8', bar: 'h-1 w-40', text: 'text-sm' },
+  md: { ring: 'h-12 w-12', bar: 'h-1.5 w-56', text: 'text-base' },
+  lg: { ring: 'h-16 w-16', bar: 'h-2 w-64', text: 'text-lg' },
+};
+
+export default function Loader({ message = 'Loading...', size = 'md' }: LoaderProps) {
+  const s = sizes[size];
+
+  return (
+    <div className="flex flex-col items-center justify-center py-10" role="status" aria-live="polite">
+      <div className="relative flex items-center justify-center mb-5">
+        <div className={`absolute ${s.ring} rounded-full border-4 border-blue-200`} />
+        <div
+          className={`absolute ${s.ring} rounded-full border-4 border-blue-600 border-t-transparent border-r-transparent animate-spin`}
+        />
+        <div
+          className={`${s.ring} scale-[0.55] rounded-full border-4 border-cyan-500 border-b-transparent border-l-transparent`}
+          style={{ animation: 'spin 1.6s linear infinite reverse' }}
+        />
+      </div>
+
+      <div className={`${s.bar} overflow-hidden rounded-full bg-gray-200`}>
+        <div
+          className={`${s.bar} rounded-full bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-600`}
+          style={{
+            animation: 'loader-slide 1.4s ease-in-out infinite',
+            backgroundSize: '200% 100%',
+          }}
+        />
+      </div>
+
+      <p className={`mt-4 font-medium text-gray-600 ${s.text}`}>{message}</p>
+
+      <style>{`
+        @keyframes loader-slide {
+          0% { transform: translateX(-100%); }
+          100% { transform: translateX(100%); }
+        }
+      `}</style>
+    </div>
+  );
+}
